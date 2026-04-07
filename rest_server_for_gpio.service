@@ -1,5 +1,5 @@
 [Unit]
-Description=A minimal RESTful server for getting and setting the status of GPIO-pins
+Description=A minimal RESTful server for getting and setting the status of GPIO-pins of a Raspberry Pi.
 Requires=network.target
 After=network.target
 
